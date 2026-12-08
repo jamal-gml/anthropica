@@ -21,6 +21,7 @@ site:
       key: section-2
       title: Documentation
       path: documentation
+      description: All Relevant Documentation
       icon: book-blank
       children:
         - type: space
