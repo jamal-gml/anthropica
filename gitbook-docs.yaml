@@ -35,6 +35,7 @@ site:
       key: section-3
       title: API Reference
       path: api-reference
+      description: All API References and Documentation
       icon: terminal
       children:
         - type: space
